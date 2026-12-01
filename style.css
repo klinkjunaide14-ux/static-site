@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1d2b3a; }
+header { background: #13324f; color: #fff; text-align: center; padding: 3rem 1rem; }
+header h1 { margin: 0 0 .5rem; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+.card { background: #fff; border-radius: 8px; padding: 1.5rem; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+.card h2 { color: #c0994f; margin-top: 0; }
+li { margin-bottom: .5rem; }
+footer { text-align: center; padding: 1.5rem; color: #667; }
